@@ -1,0 +1,5 @@
+name: "crime_documentary_master"
+title: "Crime Documentary Master"
+description: "Research a real crime case from primary sources, write a retention-built documentary script, direct AI video clips scene by scene to match narration exactly, assemble the timeline into a finished cinematic video, and pass fact, legal and technical quality gates before delivery."
+category: "Work and knowledge"
+include_in_prompt: true
